@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>Your hospital bag · luladoula</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="page">
+
+  <!-- Top bar: community context -->
+  <div class="topbar">
+    <img class="topbar-logo" src="assets/logo-circle-teal.png" alt="luladoula"/>
+    <div class="topbar-crumbs">
+      <span>Community</span>
+      <span class="sep">›</span>
+      <span>Saved guides</span>
+      <span class="sep">›</span>
+      <b>Hospital bag</b>
+    </div>
+    <span class="topbar-pill">Saves automatically</span>
+  </div>
+
+  <!-- Banner -->
+  <section class="banner">
+    <span class="dot" style="width:6px;height:6px;left:8%;top:22%"></span>
+    <span class="dot" style="width:4px;height:4px;left:14%;top:62%"></span>
+    <span class="dot" style="width:8px;height:8px;left:32%;top:18%"></span>
+    <span class="dot" style="width:5px;height:5px;left:46%;top:74%"></span>
+    <span class="dot" style="width:4px;height:4px;left:58%;top:30%"></span>
+    <div class="banner-sun" aria-hidden="true"></div>
+    <div class="banner-illu" aria-hidden="true"></div>
+    <div class="banner-content">
+      <div class="banner-eyebrow">A luladoula community guide</div>
+      <h1 class="banner-title">Your <b>hospital bag</b>, sorted.</h1>
+      <p class="banner-sub">Not the whole of Boots. Just the things that'll make you feel calm and settled whilst you're in hospital. Tick as you pack — we'll remember where you got to.</p>
+    </div>
+  </section>
+
+  <!-- Progress -->
+  <div class="progress">
+    <div class="progress-text"><b id="count">0</b> of <span id="total">0</span> packed</div>
+    <div class="progress-bar"><span id="bar" style="width:0%"></span></div>
+    <div class="progress-pct" id="pct">0%</div>
+    <button class="progress-reset" id="reset">Start over</button>
+  </div>
+
+  <!-- Intro -->
+  <p class="intro">
+    From <b>around 36 weeks</b>, keep this packed and by the door. Most hospitals are happy with <b>one bag for you and one for baby</b> — plus a small bag your partner can grab. Anything you forget, someone can bring later. <b>You've got this.</b>
+  </p>
+
+  <!-- Section 1 — for you -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2 class="section-title">For <b>you</b> — labour &amp; after</h2>
+      <span class="section-hint">12 items</span>
+    </div>
+    <div class="card" data-list="you">
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Hospital notes &amp; birth plan</span>
+          <span class="item-note">Print two copies. Pop them at the top of your bag where a midwife can find them.</span>
+        </span>
+        <span class="item-tag must">Must</span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">A long, soft t-shirt or two for labour</span>
+          <span class="item-note">Something you don't mind never wearing again. Dark colours hide everything.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Flip flops or slip-on slippers</span>
+          <span class="item-note">For the shower, the corridor, the wet floor you didn't see coming.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Lip balm + a hair tie</span>
+          <span class="item-note">Wards are dry. Hair gets in the way. Tiny things, big difference.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Snacks &amp; squash</span>
+          <span class="item-note">Flapjacks, dried mango, jelly babies. A bottle with a sports cap for sipping.</span>
+        </span>
+        <span class="item-tag nice">Bring lots</span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Maternity pads (2 packs)</span>
+          <span class="item-note">Not the slim ones. The proper ones. Trust us on this.</span>
+        </span>
+        <span class="item-tag must">Must</span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">High-waisted, dark, comfy knickers (5–6 pairs)</span>
+          <span class="item-note">Disposable or old. Anything sitting above any potential c-section line.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Two nursing bras + breast pads</span>
+          <span class="item-note">Even if you're not breastfeeding — your boobs will still have opinions on day 3.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Toiletries — small versions of the lot</span>
+          <span class="item-note">Toothbrush, toothpaste, deodorant, face wipes, dry shampoo, a bobble.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Phone, charger, <b>extra-long charging cable</b></span>
+          <span class="item-note">The plug is never near the bed. A 2m cable is a quiet act of genius.</span>
+        </span>
+        <span class="item-tag nice">Genius</span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Going-home outfit</span>
+          <span class="item-note">Soft, stretchy, what you wore around month six. Not pre-pregnancy jeans.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Something that smells like home</span>
+          <span class="item-note">A pillowcase from your own bed. A scarf. Tiny, grounding.</span>
+        </span>
+        <span class="item-tag nice">Lovely</span>
+      </label>
+    </div>
+  </section>
+
+  <!-- Doula tip -->
+  <aside class="tip">
+    <span class="tip-avatar">L</span>
+    <div class="tip-body">
+      <div class="tip-who">Lulu</div>
+      <p class="tip-text">If you're planning a <b>home birth</b> or <b>birth centre</b>, pack the same — you may still transfer, and the bag means one less thing to think about. <b>Your notes go on top.</b> Always.</p>
+    </div>
+  </aside>
+
+  <!-- Section 2 — for baby -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2 class="section-title">For <b>baby</b> — first 48 hours</h2>
+      <span class="section-hint">9 items</span>
+    </div>
+    <div class="card" data-list="baby">
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Babygros &amp; vests in newborn <i>and</i> 0–3</span>
+          <span class="item-note">3 of each. Babies arrive in surprising sizes. Wash them once first.</span>
+        </span>
+        <span class="item-tag must">Must</span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Newborn nappies (a small pack)</span>
+          <span class="item-note">Some hospitals provide, most don't. A small pack is plenty for the stay.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Cotton wool (no wipes for the first weeks)</span>
+          <span class="item-note">Plus a small bottle of water for top-and-tailing. Skin is so new.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">2 muslins</span>
+          <span class="item-note">For mopping, draping, swaddling, hiding from the world. Magic.</span>
+        </span>
+        <span class="item-tag nice">Hero item</span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">A soft hat &amp; a pair of scratch mitts</span>
+          <span class="item-note">Hats for warmth on the way home. Mitts because their nails are tiny knives.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">A blanket or two (cellular)</span>
+          <span class="item-note">Cellular = the holey ones. Layer them; remove if needed in the car seat.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Going-home outfit (newborn)</span>
+          <span class="item-note">Whatever's cute. Onesie under, cardigan over, hat on top. No fancy buttons.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Car seat — fitted &amp; <b>practised</b> in the car</span>
+          <span class="item-note">Stays in the car. Not in the bag. But you'll get sent home in it, so try the straps now.</span>
+        </span>
+        <span class="item-tag must">Must</span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Formula &amp; sterilised bottle (just in case)</span>
+          <span class="item-note">If you'd like one to hand. No pressure either way — your call, always.</span>
+        </span>
+        <span class="item-tag nice">Optional</span>
+      </label>
+    </div>
+  </section>
+
+  <!-- Section 3 — for partner / birth supporter -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">03</span>
+      <h2 class="section-title">For your <b>partner</b> or birth supporter</h2>
+      <span class="section-hint">6 items</span>
+    </div>
+    <div class="card" data-list="partner">
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Their own snacks, their own water</span>
+          <span class="item-note">Birth is long. A hangry partner helps no one. Sandwiches travel well.</span>
+        </span>
+        <span class="item-tag partner">Partner</span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">A change of clothes + a jumper</span>
+          <span class="item-note">Wards run hot, then cold. Layers are your friend.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Phone charger + headphones</span>
+          <span class="item-note">For your playlist, your hypnobirthing tracks, the family group chat.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Cash &amp; coins for parking / vending</span>
+          <span class="item-note">Hospital car parks still take coins in 2026. Sigh.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">A small notebook + pen</span>
+          <span class="item-note">For jotting times, weights, names of midwives you'll want to thank.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="item-body">
+          <span class="item-label">Toothbrush, deodorant, a clean t-shirt</span>
+          <span class="item-note">Whether they stay or pop home — feeling human helps.</span>
+        </span>
+      </label>
+    </div>
+  </section>
+
+  <!-- Doula tip 2 -->
+  <aside class="tip">
+    <span class="tip-avatar">L</span>
+    <div class="tip-body">
+      <div class="tip-who">Lulu</div>
+      <p class="tip-text">A note on <b>your birth preferences</b>: write them on <b>one page</b>, in three short lists — <i>I'd love</i>, <i>I'd rather avoid</i>, <i>if things change</i>. Easier for staff. Easier for you. Bring it out early.</p>
+    </div>
+  </aside>
+
+  <!-- On the day -->
+  <section class="day">
+    <h2 class="day-title">On the <b>day</b> itself</h2>
+    <p class="day-sub">Things you can't pack in advance. Stick this list on the fridge.</p>
+    <div class="day-grid" data-list="day">
+      <label class="day-item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="day-item-label">Phone &amp; wallet</span>
+      </label>
+      <label class="day-item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="day-item-label">Glasses / contact lens case</span>
+      </label>
+      <label class="day-item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="day-item-label">Any current medications</span>
+      </label>
+      <label class="day-item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="day-item-label">Pillow from your own bed</span>
+      </label>
+      <label class="day-item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="day-item-label">House keys (a spare set, too)</span>
+      </label>
+      <label class="day-item">
+        <input type="checkbox"/>
+        <span class="box"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span>
+        <span class="day-item-label">Tell whoever's on cat / dog / plant duty</span>
+      </label>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div class="footer-actions">
+    <button class="btn btn-primary">
+      <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+      Save to my guides
+    </button>
+    <button class="btn btn-ghost">
+      <svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+      Share with the group
+    </button>
+    <button class="btn btn-ghost">
+      <svg viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><rect x="6" y="14" width="12" height="8"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/></svg>
+      Print
+    </button>
+    <span class="footer-note"><b>Tip:</b> tap an item to tick it. We save your progress automatically.</span>
+  </div>
+
+  <!-- Sign-off -->
+  <div class="signoff">
+    you've got this.
+    <small>luladoula community · made with care</small>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  const KEY = 'lula-hospital-bag-v1';
+  const items = Array.from(document.querySelectorAll('.item, .day-item'));
+  const total = items.length;
+  document.getElementById('total').textContent = total;
+
+  let state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e) { state = {}; }
+
+  items.forEach((el, i) => {
+    const input = el.querySelector('input');
+    const id = 'i' + i;
+    if (state[id]) { el.classList.add('done'); input.checked = true; }
+    el.addEventListener('click', (e) => {
+      // toggling is handled by the input; we just sync class
+      setTimeout(() => {
+        if (input.checked) el.classList.add('done');
+        else el.classList.remove('done');
+        state[id] = input.checked;
+        localStorage.setItem(KEY, JSON.stringify(state));
+        update();
+      }, 0);
+    });
+  });
+
+  function update(){
+    const done = items.filter(el => el.classList.contains('done')).length;
+    document.getElementById('count').textContent = done;
+    const pct = total ? Math.round(done / total * 100) : 0;
+    document.getElementById('pct').textContent = pct + '%';
+    document.getElementById('bar').style.width = pct + '%';
+  }
+
+  document.getElementById('reset').addEventListener('click', () => {
+    state = {};
+    localStorage.removeItem(KEY);
+    items.forEach(el => { el.classList.remove('done'); el.querySelector('input').checked = false; });
+    update();
+  });
+
+  update();
+})();
+</script>
+</body>
+</html>

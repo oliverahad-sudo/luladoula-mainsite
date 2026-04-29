@@ -1,0 +1,256 @@
+/* ============================================================
+   luladoula · Colors & Type
+   Single source of truth for brand tokens.
+   Import with: <link rel="stylesheet" href="colors_and_type.css">
+   ============================================================ */
+
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap");
+
+:root {
+  /* ---------- Brand palette ----------
+     Two worlds coexist:
+     1) Marketing/celebration — pink→orange sunrise gradient
+     2) Product/app — calm teal with warm coral accents
+  */
+
+  /* Pink → Orange (hero gradient stops, sampled from marketing site) */
+  --lula-pink-hot:      #FA2D7C;   /* brightest pink, top-left of hero */
+  --lula-pink:          #F24381;   /* primary pink for buttons, CTA */
+  --lula-pink-rose:     #EB5486;   /* softer pink for body accents */
+  --lula-pink-deep:     #C63A6F;   /* headline pink on light bg */
+  --lula-coral:         #F67F5E;   /* coral — sun, logo circle on teal */
+  --lula-orange:        #F68252;   /* orange mid of gradient */
+  --lula-peach:         #F59836;   /* warm peach, gradient end */
+  --lula-peach-pale:    #FFD8C2;   /* very pale peach, soft backgrounds */
+
+  /* Teals (app surfaces, feature cards, second illustration world) */
+  --lula-teal:          #009B9C;   /* primary teal — app banners */
+  --lula-teal-deep:     #0E7B7B;
+  --lula-teal-bright:   #2CC6B9;   /* feature cards, "Fun & engaging" */
+  --lula-mint:          #B3ECD2;   /* pale green background panel */
+  --lula-mint-pale:     #E6F7EE;   /* ultra-light tint */
+
+  /* Accents (feature-card palette from marketing site) */
+  --lula-purple:        #8E5AA3;   /* "Made with love" card */
+  --lula-purple-soft:   #C896D6;
+  --lula-blue:          #5A9BD4;   /* "Everything you need" card */
+  --lula-yellow:        #F4C64C;
+
+  /* Neutrals — warm, never pure grey */
+  --lula-ink:           #2B1A23;   /* body text, slight warmth */
+  --lula-ink-soft:      #5D4A52;   /* secondary text */
+  --lula-ink-mute:      #8B7880;   /* tertiary, captions */
+  --lula-line:          #EADFE3;   /* hairlines, dividers */
+  --lula-line-soft:     #F5EEF1;
+  --lula-cream:         #FFF9F6;   /* warm off-white page bg */
+  --lula-bg:            #FFFFFF;
+  --lula-white:         #FFFFFF;
+
+  /* Signature gradients */
+  --lula-gradient-hero:    linear-gradient(105deg, #FA2D7C 0%, #F24381 35%, #F68252 75%, #F59836 100%);
+  --lula-gradient-warm:    linear-gradient(135deg, #F24381 0%, #F67F5E 55%, #F59836 100%);
+  --lula-gradient-sunrise: linear-gradient(180deg, #F37F5E 0%, #F59836 100%);
+  --lula-gradient-teal:    linear-gradient(180deg, #009B9C 0%, #0E7B7B 100%);
+  --lula-gradient-soft:    linear-gradient(135deg, #FFD8C2 0%, #FFF9F6 100%);
+
+  /* Semantic roles (use these in components rather than raw brand tokens) */
+  --fg-1:              var(--lula-ink);
+  --fg-2:              var(--lula-ink-soft);
+  --fg-3:              var(--lula-ink-mute);
+  --fg-on-warm:        #FFFFFF;        /* on pink/orange/teal fills */
+  --fg-brand:          var(--lula-pink-deep);
+  --bg-1:              var(--lula-bg);
+  --bg-2:              var(--lula-cream);
+  --bg-3:              var(--lula-line-soft);
+  --border-1:          var(--lula-line);
+  --border-2:          var(--lula-line-soft);
+  --accent:            var(--lula-pink);
+  --accent-hover:      var(--lula-pink-deep);
+  --success:           var(--lula-teal);
+  --warning:           var(--lula-peach);
+  --danger:            var(--lula-pink-hot);
+
+  /* ---------- Type ----------
+     Fredoka for 95% of everything. Caveat is the handwritten accent
+     used sparingly — the "lula" logo itself is hand-drawn, and the
+     occasional pull-quote or signature can echo that script feel.
+     There is no serif in the system.
+  */
+  --font-display: "Fredoka", ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+  --font-body:    "Fredoka", ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+  --font-script:  "Caveat", "Fredoka", cursive;         /* accent only */
+
+  /* Type scale — rounded, friendly, slightly oversized */
+  --text-2xs:  12px;
+  --text-xs:   13px;
+  --text-sm:   14px;
+  --text-md:   16px;
+  --text-lg:   18px;
+  --text-xl:   22px;
+  --text-2xl:  28px;
+  --text-3xl:  36px;
+  --text-4xl:  48px;
+  --text-5xl:  64px;
+  --text-6xl:  84px;
+
+  /* Weights — Fredoka ships 300–700, we use 400/500/600/700 */
+  --w-light:    300;
+  --w-regular:  400;
+  --w-medium:   500;
+  --w-semibold: 600;
+  --w-bold:     700;
+
+  /* Line-heights — roomy; the brand feels calm, not cramped */
+  --lh-tight:   1.1;
+  --lh-snug:    1.25;
+  --lh-normal:  1.5;
+  --lh-relaxed: 1.65;
+
+  /* ---------- Spacing — 4px base ---------- */
+  --space-0:   0;
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-8:   32px;
+  --space-10:  40px;
+  --space-12:  48px;
+  --space-16:  64px;
+  --space-20:  80px;
+  --space-24:  96px;
+
+  /* ---------- Radii — generously rounded, never sharp ---------- */
+  --radius-xs:   6px;
+  --radius-sm:   10px;
+  --radius-md:   14px;
+  --radius-lg:   20px;
+  --radius-xl:   28px;
+  --radius-2xl:  36px;
+  --radius-pill: 999px;
+  --radius-card: 18px;     /* default card */
+  --radius-btn:  999px;    /* buttons are pills */
+
+  /* ---------- Shadows — warm, never black/cool ---------- */
+  --shadow-xs:   0 1px 2px rgba(198, 58, 111, 0.06);
+  --shadow-sm:   0 2px 6px rgba(198, 58, 111, 0.08);
+  --shadow-md:   0 8px 24px rgba(198, 58, 111, 0.10);
+  --shadow-lg:   0 16px 40px rgba(198, 58, 111, 0.14);
+  --shadow-card: 0 12px 32px rgba(198, 58, 111, 0.12);
+  --shadow-glow-coral: 0 0 0 6px rgba(246, 127, 94, 0.18);
+
+  /* ---------- Motion ---------- */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-soft:     cubic-bezier(0.33, 1, 0.68, 1);     /* default for hovers */
+  --ease-bounce:   cubic-bezier(0.34, 1.56, 0.64, 1);  /* pill presses */
+  --dur-fast:   120ms;
+  --dur-med:    220ms;
+  --dur-slow:   360ms;
+}
+
+/* ============================================================
+   Semantic type roles — components can style with these directly
+   ============================================================ */
+
+html { font-family: var(--font-body); color: var(--fg-1); }
+
+.lula-h1,
+.lula-h2,
+.lula-h3,
+.lula-h4,
+.lula-lead,
+.lula-p,
+.lula-caption,
+.lula-eyebrow {
+  font-family: var(--font-display);
+  margin: 0;
+}
+
+.lula-h1 {
+  font-size: var(--text-5xl);
+  line-height: var(--lh-tight);
+  font-weight: var(--w-regular);     /* light, airy hero style */
+  letter-spacing: -0.01em;
+  color: var(--fg-1);
+}
+.lula-h1 strong, .lula-h1 b {
+  font-weight: var(--w-semibold);    /* bold the keyword, not the whole line */
+  color: inherit;
+}
+
+.lula-h2 {
+  font-size: var(--text-3xl);
+  line-height: var(--lh-snug);
+  font-weight: var(--w-regular);
+  letter-spacing: -0.005em;
+  color: var(--fg-brand);
+}
+.lula-h2 strong, .lula-h2 b {
+  font-weight: var(--w-semibold);
+  color: inherit;
+}
+
+.lula-h3 {
+  font-size: var(--text-xl);
+  line-height: var(--lh-snug);
+  font-weight: var(--w-semibold);
+  color: var(--fg-brand);
+}
+
+.lula-h4 {
+  font-size: var(--text-lg);
+  line-height: var(--lh-snug);
+  font-weight: var(--w-semibold);
+  color: var(--fg-1);
+}
+
+.lula-lead {
+  font-size: var(--text-lg);
+  line-height: var(--lh-relaxed);
+  font-weight: var(--w-regular);
+  color: var(--fg-2);
+  text-wrap: pretty;
+}
+
+.lula-p {
+  font-size: var(--text-md);
+  line-height: var(--lh-relaxed);
+  font-weight: var(--w-regular);
+  color: var(--fg-2);
+  text-wrap: pretty;
+}
+
+.lula-caption {
+  font-size: var(--text-sm);
+  line-height: var(--lh-normal);
+  font-weight: var(--w-regular);
+  color: var(--fg-3);
+}
+
+.lula-eyebrow {
+  font-size: var(--text-xs);
+  line-height: var(--lh-normal);
+  font-weight: var(--w-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fg-brand);
+}
+
+.lula-script {
+  font-family: var(--font-script);
+  font-weight: var(--w-medium);
+  letter-spacing: 0.005em;
+}
+
+/* On-warm variants (when text sits on the pink/orange/teal fills) */
+.lula-on-warm .lula-h1,
+.lula-on-warm .lula-h2,
+.lula-on-warm .lula-h3,
+.lula-on-warm .lula-h4,
+.lula-on-warm .lula-lead,
+.lula-on-warm .lula-p,
+.lula-on-warm .lula-caption,
+.lula-on-warm .lula-eyebrow { color: var(--fg-on-warm); }
+.lula-on-warm .lula-p { color: rgba(255,255,255,0.92); }
+.lula-on-warm .lula-caption { color: rgba(255,255,255,0.78); }
